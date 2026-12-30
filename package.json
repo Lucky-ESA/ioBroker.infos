@@ -27,7 +27,7 @@
         "node": ">= 22"
     },
     "dependencies": {
-        "@iobroker/adapter-core": "^3.4.3",
+        "@iobroker/adapter-core": "^3.5.0",
         "axios": "^1.21.0",
         "jshashes": "^1.0.8",
         "semver": "^7.8.6",
